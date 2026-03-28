@@ -1,1 +1,18 @@
-neovim/.config/nvim/plugged/
+```
+# Configuration and temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+.#*
+```
